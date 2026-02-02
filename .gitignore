@@ -1,0 +1,21 @@
+# Maven
+target/
+test-output/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+
+# Appium / Selenium artifacts
+*.png
+*.mp4
+
+# Node
+node_modules/
